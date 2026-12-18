@@ -1,0 +1,10 @@
+streamlit
+groq
+python-dotenv
+pillow
+ultralytics
+opencv-python
+numpy
+gTTS
+pyttsx3
+sounddevice
